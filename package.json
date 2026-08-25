@@ -1,0 +1,30 @@
+{
+  "name": "insight-timer-bowl-ring",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebGL hero prototype for Insight Timer: a ring of practice words turning around a copper singing bowl, with log in and a four-step sign up. Builds to one self-contained HTML file.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.app.mjs",
+    "dev": "node build.app.mjs --dev",
+    "serve": "npm run build && npx --yes serve dist",
+    "images": "node tools/morph-images.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.0.20",
+    "@fontsource/newsreader": "^5.3.0",
+    "@react-three/fiber": "^9.7.0",
+    "esbuild": "^0.21.5",
+    "gsap": "^3.12.5",
+    "ogl": "^1.0.11",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "smooothy": "^0.0.35",
+    "three": "^0.166.1",
+    "troika-three-text": "^0.52.5",
+    "zustand": "^5.0.15"
+  }
+}
